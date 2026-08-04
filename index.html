@@ -9,6 +9,15 @@
 <body>
     <header>
         <h1>Weather App</h1>
+        <button id="lang-tr">Türkçe</button>
+        <button id="lang-en">English</button>
+        <button id="lang-es">Español</button>
+
+        <select id="langSelect">
+            <option value="tr">Türkçe</option>
+            <option value="en">English</option>
+            <option value="es">Español</option>
+        </select>
     </header>
     <main>
         <form>
@@ -17,11 +26,19 @@
         <input type="text" name="city" id="city">
         <br>
         <input type="submit" value="Submit" id="submitButton">
+
+    
+        <p id="weather-result"></p>
+
+        <p id="last-searched-city"></p>
+
+
+
     </form>
     </main>
     <footer>
         <p>Burak Yakan © 2026</p>
-        <p>Weather Information Source: ppen-meteo.com</p>
+        <p>Weather Information Source: <a href="https://www.open-meteo.com" target="_blank">open-meteo.com</a></p>
     </footer>
 
     <script src="script.js"></script>
