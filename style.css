@@ -81,6 +81,7 @@ form label {
     letter-spacing: 1.5px;
     color: rgba(255, 255, 255, 0.8);
     font-weight: 600;
+    align-self: center;
 }
 
 /* Form içindeki anlamsız <br> etiketlerini gizliyoruz */
@@ -216,4 +217,16 @@ footer a:hover {
     padding: 10px;
     background-color: #ffffff;
     color: #333333;
+}
+
+#github, #linkedin{
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+    padding: 6px 12px;
+    margin-left: 5px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 0.8rem;
+    transition: all 0.3s ease;
 }
