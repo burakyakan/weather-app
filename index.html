@@ -1,57 +1,49 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
+  <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Weather Forecast – yakan.dev</title>
-    <link rel="icon" type="image/x-icon" href="/assets/icons/favicon.ico">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
-</head>
-<body>
+  </head>
+  <body>
     <header>
-        <h1>Weather App</h1>
-        <button id="lang-tr">Türkçe</button>
-        <button id="lang-en">English</button>
-        <button id="lang-es">Español</button>
-        <a href="https://github.com/burakyakan/weather-app" target="_blank" rel="noopener noreferrer">
-            <i id="github" class="fa-brands fa-github" style="font-size: 36px; color: #242223; margin-left: 20px; margin-right: 20px;"></i>
-        </a>
-        <a href="https://www.linkedin.com/in/burakyakan/" target="_blank" rel="noopener noreferrer">
-            <i id="github" class="fa-brands fa-linkedin"></i>
-        </a>
-
-        
-
-        <select id="langSelect">
-            <option value="tr">Türkçe</option>
-            <option value="en">English</option>
-            <option value="es">Español</option>
-        </select>
+      <h1>Weather App</h1>
+      <a href="https://github.com/burakyakan/weather-app" target="_blank" rel="noopener noreferrer">
+        <i id="source-code" class="fa-solid fa-code"></i>
+      </a>
+      <a href="https://github.com/burakyakan" target="_blank" rel="noopener noreferrer">
+        <i id="github" class="fa-brands fa-github"></i>
+      </a>
+      <a href="https://www.linkedin.com/in/burakyakan/" target="_blank" rel="noopener noreferrer">
+        <i id="linkedin" class="fa-brands fa-linkedin"></i>
+      </a>
+      <a href="mailto:burak@yakan.dev" target="_blank" rel="noopener noreferrer">
+        <i id="email" class="fa-solid fa-envelope"></i>
+      </a>
+      <a href="https://yakan.dev" target="_blank" rel="noopener noreferrer">
+        <i id="website" class="fa-solid fa-globe"></i>
+      </a>
     </header>
+
     <main>
-        <form>
+      <form>
         <label for="city">City</label>
-        <br>
-        <input type="text" name="city" id="city">
-        <br>
+        <input type="text" name="city" id="city" placeholder="Enter the location...">
         <input type="submit" value="Submit" id="submitButton">
-
-    
         <p id="weather-result"></p>
-
         <p id="last-searched-city"></p>
-
-
-
-    </form>
+      </form>
     </main>
+
     <footer>
-        <p>Burak Yakan © 2026 – <a href="https://yakan.dev" target="_blank">yakan.dev</a></p>
-        <p>Weather Information Source: <a href="https://www.open-meteo.com" target="_blank">open-meteo.com</a></p>
+      <p>Burak Yakan © 2026 – <a href="https://yakan.dev" target="_blank">yakan.dev</a></p>
+      <p>Weather Information Source: <a href="https://www.open-meteo.com" target="_blank">open-meteo.com</a></p>
     </footer>
 
     <script src="script.js"></script>
-</body>
+  </body>
 </html>
