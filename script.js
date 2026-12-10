@@ -46,9 +46,8 @@ const weatherDescriptions = {
   95: "having a thunderstorm"
 };
 
-
 function getWeatherText(code) {
-  return weatherDescriptions[code] || "experiencing unknown weather condition";
+  return weatherDescriptions[code] || "experiencing unknown weather conditions";
 }
 
 function getWindDirectionText(degrees) {
