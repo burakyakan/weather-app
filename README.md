@@ -1,4 +1,3 @@
-
 # 🌤️ Weather Forecast
 
 A clean, responsive weather forecast application built with vanilla HTML, CSS, and JavaScript. Designed to provide instant real-time weather updates using the Open-Meteo API with persistent local browser storage for your last searched city.
