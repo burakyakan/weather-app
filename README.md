@@ -13,11 +13,12 @@ A clean, responsive weather forecast application built with vanilla HTML, CSS, a
 - **Persistent Storage:** Automatically saves your last searched city and country to `localStorage`, displaying it upon your next visit.
 - **Input Validation & Error Handling:** Handles empty inputs, whitespace trimming, and invalid location queries with clear user feedback.
 - **Responsive Glassmorphism UI:** Features a modern frosted-glass card layout that adapts cleanly across desktop and mobile viewports.
+- **Technical SEO & Social Previews:** Configured with semantic HTML, canonical tags, Open Graph metadata, and an XML sitemap for search engine indexing and rich link previews.
 
 ## 🛠️ Tech Stack
 
-- **Core:** HTML5, CSS3, Vanilla JavaScript (ES6+)
-- **APIs:** [Open-Meteo Geocoding &amp; Forecast APIs](https://open-meteo.com/)
+- **Core:** HTML, CSS, JavaScript
+- **APIs:** [Open-Meteo Geocoding & Forecast APIs](https://open-meteo.com/)
 - **Icons:** Font Awesome
 - **Deployment:** Vercel
 
@@ -28,9 +29,12 @@ weather-app/
 ├── favicon.ico               # Application favicon
 ├── index.html                # Semantic HTML markup
 ├── LICENSE                   # MIT License
+├── og-image.png              # Social media Open Graph preview image
 ├── preview.png               # A preview image of the app for GitHub
 ├── README.md                 # Project documentation
+├── robots.txt                # Search engine crawler instructions
 ├── script.js                 # API integration, weather helpers, and DOM logic
+├── sitemap.xml               # XML sitemap for search engine indexing
 └── style.css                 # Responsive glassmorphism styles
 ```
 
