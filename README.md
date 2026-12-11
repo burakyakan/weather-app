@@ -18,7 +18,7 @@ A clean, responsive weather forecast application built with vanilla HTML, CSS, a
 ## 🛠️ Tech Stack
 
 - **Core:** HTML, CSS, JavaScript
-- **APIs:** [Open-Meteo Geocoding & Forecast APIs](https://open-meteo.com/)
+- **APIs:** [Open-Meteo Geocoding &amp; Forecast APIs](https://open-meteo.com/)
 - **Icons:** Font Awesome
 - **Deployment:** Vercel
 
