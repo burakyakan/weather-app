@@ -7,28 +7,35 @@
     <link rel="icon" type="image/x-icon" href="favicon.ico">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="canonical" href="https://weather.yakan.dev/">
     <meta name="author" content="Burak Yakan">
     <meta name="robots" content="index, follow">
-    <meta name="description" content="A weather forecast app.">
+    <meta name="description" content="Check real-time weather forecasts, temperature, humidity, and wind conditions for any city worldwide.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://weather.yakan.dev/">
+    <meta property="og:title" content="Weather Forecast – yakan.dev">
+    <meta property="og:description" content="Check real-time weather forecasts, temperature, humidity, and wind conditions for any city worldwide.">
+    <meta property="og:image" content="https://weather.yakan.dev/preview.png">
+    <meta name="twitter:card" content="summary_large_image">
 
-  </head>
+  </head> 
   <body>
     <header>
       <h1>Weather App</h1>
-      <a href="https://github.com/burakyakan/weather-app" target="_blank" rel="noopener noreferrer">
-        <i id="source-code" class="fa-solid fa-code"></i>
+      <a href="https://github.com/burakyakan/weather-app" target="_blank" rel="noopener noreferrer" aria-label="View Source Code on GitHub">
+        <i id="source-code" class="fa-solid fa-code" aria-hidden="true"></i>
       </a>
-      <a href="https://github.com/burakyakan" target="_blank" rel="noopener noreferrer">
-        <i id="github" class="fa-brands fa-github"></i>
+      <a href="https://github.com/burakyakan" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile">
+        <i id="github" class="fa-brands fa-github" aria-hidden="true"></i>
       </a>
-      <a href="https://www.linkedin.com/in/burakyakan/" target="_blank" rel="noopener noreferrer">
-        <i id="linkedin" class="fa-brands fa-linkedin"></i>
+      <a href="https://www.linkedin.com/in/burakyakan/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile">
+        <i id="linkedin" class="fa-brands fa-linkedin" aria-hidden="true"></i>
       </a>
-      <a href="mailto:burak@yakan.dev" target="_blank" rel="noopener noreferrer">
-        <i id="email" class="fa-solid fa-envelope"></i>
+      <a href="mailto:burak@yakan.dev" target="_blank" rel="noopener noreferrer" aria-label="Send Email">
+        <i id="email" class="fa-solid fa-envelope" aria-hidden="true"></i>
       </a>
-      <a href="https://yakan.dev" target="_blank" rel="noopener noreferrer">
-        <i id="website" class="fa-solid fa-globe"></i>
+      <a href="https://yakan.dev" target="_blank" rel="noopener noreferrer" aria-label="Personal Website">
+        <i id="website" class="fa-solid fa-globe" aria-hidden="true"></i>
       </a>
     </header>
 
@@ -37,14 +44,14 @@
         <label for="city">City</label>
         <input type="text" name="city" id="city" placeholder="Enter the location...">
         <input type="submit" value="Submit" id="submitButton">
-        <p id="weather-result"></p>
+        <p id="weather-result" aria-live="polite"></p>
         <p id="last-searched-city"></p>
       </form>
     </main>
 
     <footer>
-      <p>© 2026 Burak Yakan – <a href="https://yakan.dev" target="_blank">yakan.dev</a></p>
-      <p>Weather Information Source: <a href="https://www.open-meteo.com" target="_blank">open-meteo.com</a></p>
+      <p>© 2026 Burak Yakan – <a href="https://yakan.dev" target="_blank" rel="noopener noreferrer">yakan.dev</a></p>
+      <p>Weather Information Source: <a href="https://www.open-meteo.com" target="_blank" rel="noopener noreferrer">open-meteo.com</a></p>
     </footer>
 
     <script src="script.js"></script>
