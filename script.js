@@ -13,6 +13,13 @@ if (storedCity && storedCountry) {
 
 submitButton.addEventListener("click", (e) => {
   e.preventDefault();
+  
+  if (window.matchMedia("(pointer: coarse)").matches) {
+    cityNameInput.blur();
+  } else {
+    cityNameInput.focus();
+  }
+
   const city = cityNameInput.value.trim();
 
   if (!city) {
