@@ -8,7 +8,7 @@ const storedCity = localStorage.getItem('savedCity');
 const storedCountry = localStorage.getItem('savedCountry');
 
 if (storedCity && storedCountry) {
-  lastSearchedCity.innerText = `Last Searched City: ${storedCity}, ${storedCountry}`;
+  lastSearchedCity.textContent = `Last Searched City: ${storedCity}, ${storedCountry}`;
 }
 
 submitButton.addEventListener("click", (e) => {
@@ -23,10 +23,9 @@ submitButton.addEventListener("click", (e) => {
   const city = cityNameInput.value.trim();
 
   if (!city) {
-    weatherResult.innerText = "Please enter a valid city name.";
+    weatherResult.textContent = "Please enter a valid city name.";
     return;
   }
-  console.log(`Button pressed! City Name: ${city}`);
   getWeather(city);
 }
 );
@@ -80,15 +79,13 @@ async function getWeather(cityName) {
     const geoData = await geoResponse.json();
 
     if (!geoData.results || geoData.results.length === 0) {
-      console.log(`Could not find ${cityName}.`);
-      weatherResult.innerText = `Could not find "${cityName}". Please try another location.`
+      weatherResult.textContent = `Could not find "${cityName}". Please try another location.`
       return;
     }
 
     const { latitude, longitude, name, country } = geoData.results[0];
-    console.log(`Location found: ${name}, ${country}, ${latitude}, ${longitude}`);
 
-    lastSearchedCity.innerText = `Last Searched City: ${name}, ${country}`;
+    lastSearchedCity.textContent = `Last Searched City: ${name}, ${country}`;
     localStorage.setItem('savedCity', name);
     localStorage.setItem('savedCountry', country);
 
@@ -103,11 +100,11 @@ async function getWeather(cityName) {
 
 
     const resultText = `In ${name}, ${country}, it's currently ${weatherConditionText} with a temperature of ${temperature_2m}°C (feels like ${apparent_temperature}°C). Humidity is at ${relative_humidity_2m}%, precipitation is ${precipitation} mm, and winds are blowing at ${wind_speed_10m} km/h from the ${windDirectionText}.`;
-    console.log(resultText);
-    weatherResult.innerText = resultText;
+    weatherResult.textContent = resultText;
   }
   catch (error) {
-    console.log(`An error occurred!`, error);
+    console.error(`An error occurred!`, error);
+    weatherResult.textContent = "Something went wrong. Please try again.";
   }
 }
 
