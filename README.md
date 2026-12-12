@@ -48,7 +48,11 @@ weather-app/
    ```
 2. **Run locally**
 
-   Since this project uses vanilla web technologies without a build step, simply open `index.html` in your browser or launch it using a local development server (such as the VS Code **Live Server** extension).
+Open `index.html` with a local development server (such as VS Code Live Server) or run:
+
+   ```bash
+   npx serve .
+   ```
 
 ## 📄 License
 
