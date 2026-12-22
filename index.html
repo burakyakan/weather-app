@@ -3,11 +3,13 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Weather Forecast – yakan.dev</title>
+    <title>Weather Forecast – Real-Time Global Weather | yakan.dev</title>
     <link rel="icon" href="favicon.ico" sizes="any">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <link rel="canonical" href="https://weather.yakan.dev/">
+    <link rel="manifest" href="/site.webmanifest">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <meta name="author" content="Burak Yakan">
     <meta name="robots" content="index, follow">
     <meta name="description" content="Check real-time weather forecasts, temperature, humidity, and wind conditions for any city worldwide.">
@@ -38,6 +40,11 @@
         }
       }
     </script>
+
+    <script>
+      window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
 
   </head> 
   <body>
@@ -71,7 +78,7 @@
     </main>
 
     <footer>
-      <p>© 2026 Burak Yakan – <a href="https://yakan.dev" target="_blank" rel="noopener noreferrer">yakan.dev</a></p>
+      <p>© <span id="year">2026</span> Burak Yakan – <a href="https://yakan.dev" target="_blank" rel="noopener noreferrer">yakan.dev</a></p>      
       <p>Weather Information Source: <a href="https://www.open-meteo.com" target="_blank" rel="noopener noreferrer">open-meteo.com</a></p>
     </footer>
 

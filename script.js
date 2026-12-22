@@ -7,6 +7,11 @@ const lastSearchedCity = document.getElementById("last-searched-city");
 const storedCity = localStorage.getItem('savedCity');
 const storedCountry = localStorage.getItem('savedCountry');
 
+const yearElement = document.getElementById("year");
+if (yearElement) {
+  yearElement.textContent = new Date().getFullYear();
+}
+
 if (storedCity && storedCountry) {
   lastSearchedCity.textContent = `Last Searched City: ${storedCity}, ${storedCountry}`;
 }
@@ -107,6 +112,3 @@ async function getWeather(cityName) {
     weatherResult.textContent = "Something went wrong. Please try again.";
   }
 }
-
-
-
